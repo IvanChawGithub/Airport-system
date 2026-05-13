@@ -1,0 +1,415 @@
+
+Thread-Plane-1: Requesting Landing permission.
+Thread-Plane-1: Landing Permission granted for Plane-1
+Thread-Plane-1: Plane-1 has Landed.
+Thread-Plane-1: Docked at Gate. Passengers disembarking.
+Thread-Plane-2: Requesting Landing permission.
+Thread-Plane-2: Landing Permission granted for Plane-2
+Truck: Refueling Plane-1 (Requested by Thread-Plane-1)
+Thread-Plane-2: Plane-2 has Landed.
+Thread-Plane-2: Docked at Gate. Passengers disembarking.
+Thread-Plane-3: Requesting Landing permission.
+Thread-Plane-3: Landing Permission granted for Plane-3
+Thread-Plane-1: Boarding 47 passengers.
+Thread-Plane-1: Requesting Take-off permission.
+Truck: Refueling Plane-2 (Requested by Thread-Plane-2)
+Thread-Plane-3: Plane-3 has Landed.
+Thread-Plane-3: Docked at Gate. Passengers disembarking.
+ATC: Take-off granted for Plane-1
+Thread-Plane-4: Requesting Landing permission.
+Thread-Plane-2: Boarding 11 passengers.
+Thread-Plane-2: Requesting Take-off permission.
+Truck: Refueling Plane-3 (Requested by Thread-Plane-3)
+ATC: Take-off granted for Plane-2
+Thread-Plane-3: Boarding 41 passengers.
+Thread-Plane-3: Requesting Take-off permission.
+Thread-Plane-4: Landing Permission granted for Plane-4
+Thread-Plane-5: Requesting Landing permission.
+Thread-Plane-6: Requesting Landing permission.
+Thread-Plane-4: Plane-4 has Landed.
+Thread-Plane-4: Docked at Gate. Passengers disembarking.
+ATC: Take-off granted for Plane-3
+Thread-Emergency-X: Requesting Landing permission.
+ATC: EMERGENCY! Priority for Emergency-X
+Truck: Refueling Plane-4 (Requested by Thread-Plane-4)
+Thread-Plane-5: Landing Permission granted for Plane-5
+Thread-Plane-4: Boarding 29 passengers.
+Thread-Plane-5: Plane-5 has Landed.
+Thread-Plane-5: Docked at Gate. Passengers disembarking.
+Thread-Plane-4: Requesting Take-off permission.
+Thread-Plane-6: Landing Permission granted for Plane-6
+Truck: Refueling Plane-5 (Requested by Thread-Plane-5)
+Thread-Plane-6: Plane-6 has Landed.
+Thread-Plane-6: Docked at Gate. Passengers disembarking.
+ATC: Take-off granted for Plane-4
+Thread-Plane-5: Boarding 10 passengers.
+Thread-Plane-5: Requesting Take-off permission.
+Truck: Refueling Plane-6 (Requested by Thread-Plane-6)
+ATC: Take-off granted for Plane-5
+Thread-Plane-6: Boarding 38 passengers.
+Thread-Plane-6: Requesting Take-off permission.
+Thread-Emergency-X: Landing Permission granted for Emergency-X
+Thread-Emergency-X: Emergency-X has Landed.
+Thread-Emergency-X: Docked at Gate. Passengers disembarking.
+ATC: Take-off granted for Plane-6
+Truck: Refueling Emergency-X (Requested by Thread-Emergency-X)
+Thread-Emergency-X: Boarding 6 passengers.
+Thread-Emergency-X: Requesting Take-off permission.
+ATC: Take-off granted for Emergency-X
+
+--- ATC FINAL STATISTICS ---
+Planes Served: 7
+Total Passengers: 182
+Sanity Check: All gates clear.
+
+Thread-Plane-1: Requesting Landing permission.
+Thread-Plane-1: Landing Permission granted for Plane-1
+Thread-Plane-1: Plane-1 has Landed.
+Thread-Plane-1: Docked at Gate. Passengers disembarking.
+Thread-Plane-2: Requesting Landing permission.
+Thread-Plane-2: Landing Permission granted for Plane-2
+Truck: Refueling Plane-1 (Requested by Thread-Plane-1)
+Thread-Plane-2: Plane-2 has Landed.
+Thread-Plane-2: Docked at Gate. Passengers disembarking.
+Thread-Plane-3: Requesting Landing permission.
+Thread-Plane-3: Landing Permission granted for Plane-3
+Thread-Plane-1: Boarding 34 passengers.
+Thread-Plane-1: Requesting Take-off permission.
+Truck: Refueling Plane-2 (Requested by Thread-Plane-2)
+Thread-Plane-3: Plane-3 has Landed.
+Thread-Plane-3: Docked at Gate. Passengers disembarking.
+ATC: Take-off granted for Plane-1
+Thread-Plane-2: Boarding 21 passengers.
+Thread-Plane-2: Requesting Take-off permission.
+Thread-Plane-4: Requesting Landing permission.
+Truck: Refueling Plane-3 (Requested by Thread-Plane-3)
+ATC: Take-off granted for Plane-2
+Thread-Plane-5: Requesting Landing permission.
+Thread-Plane-6: Requesting Landing permission.
+Thread-Plane-3: Boarding 7 passengers.
+Thread-Plane-3: Requesting Take-off permission.
+Thread-Plane-4: Landing Permission granted for Plane-4
+Thread-Plane-4: Plane-4 has Landed.
+Thread-Plane-4: Docked at Gate. Passengers disembarking.
+ATC: Take-off granted for Plane-3
+Truck: Refueling Plane-4 (Requested by Thread-Plane-4)
+Thread-Plane-5: Landing Permission granted for Plane-5
+Thread-Plane-4: Boarding 28 passengers.
+Thread-Plane-4: Requesting Take-off permission.
+Thread-Plane-5: Plane-5 has Landed.
+Thread-Plane-5: Docked at Gate. Passengers disembarking.
+Thread-Plane-6: Landing Permission granted for Plane-6
+Truck: Refueling Plane-5 (Requested by Thread-Plane-5)
+Thread-Plane-6: Plane-6 has Landed.
+Thread-Plane-6: Docked at Gate. Passengers disembarking.
+ATC: Take-off granted for Plane-4
+Thread-Plane-5: Boarding 39 passengers.
+Thread-Plane-5: Requesting Take-off permission.
+Truck: Refueling Plane-6 (Requested by Thread-Plane-6)
+ATC: Take-off granted for Plane-5
+Thread-Plane-6: Boarding 46 passengers.
+Thread-Plane-6: Requesting Take-off permission.
+ATC: Take-off granted for Plane-6
+
+--- ATC FINAL STATISTICS ---
+Planes Served: 6
+Total Passengers: 175
+Sanity Check: All gates clear.
+
+Thread-Plane-1: Requesting Landing permission.
+Thread-Plane-1: Landing Permission granted for Plane-1
+Thread-Plane-1: Plane-1 has Landed.
+Thread-Plane-1: Docked at Gate. Passengers disembarking.
+Thread-Plane-2: Requesting Landing permission.
+Thread-Plane-2: Landing Permission granted for Plane-2
+Truck: Refueling Plane-1 (Requested by Thread-Plane-1)
+Thread-Plane-2: Plane-2 has Landed.
+Thread-Plane-2: Docked at Gate. Passengers disembarking.
+Thread-Plane-1: Boarding 35 passengers.
+Thread-Plane-1: Requesting Take-off permission.
+ATC: Take-off granted for Plane-1
+Thread-Plane-3: Requesting Landing permission.
+Truck: Refueling Plane-2 (Requested by Thread-Plane-2)
+Thread-Plane-3: Landing Permission granted for Plane-3
+Thread-Plane-2: Boarding 27 passengers.
+Thread-Plane-2: Requesting Take-off permission.
+Thread-Plane-4: Requesting Landing permission.
+Thread-Plane-5: Requesting Landing permission.
+Thread-Plane-3: Plane-3 has Landed.
+Thread-Plane-3: Docked at Gate. Passengers disembarking.
+ATC: Take-off granted for Plane-2
+Thread-Plane-6: Requesting Landing permission.
+Truck: Refueling Plane-3 (Requested by Thread-Plane-3)
+Thread-Plane-4: Landing Permission granted for Plane-4
+Thread-Plane-3: Boarding 23 passengers.
+Thread-Plane-3: Requesting Take-off permission.
+Thread-Plane-4: Plane-4 has Landed.
+Thread-Plane-4: Docked at Gate. Passengers disembarking.
+Thread-Plane-5: Landing Permission granted for Plane-5
+Truck: Refueling Plane-4 (Requested by Thread-Plane-4)
+Thread-Plane-5: Plane-5 has Landed.
+Thread-Plane-5: Docked at Gate. Passengers disembarking.
+ATC: Take-off granted for Plane-3
+Thread-Plane-4: Boarding 5 passengers.
+Thread-Plane-4: Requesting Take-off permission.
+Truck: Refueling Plane-5 (Requested by Thread-Plane-5)
+ATC: Take-off granted for Plane-4
+Thread-Plane-5: Boarding 44 passengers.
+Thread-Plane-5: Requesting Take-off permission.
+Thread-Plane-6: Landing Permission granted for Plane-6
+Thread-Plane-6: Plane-6 has Landed.
+ATC: Take-off granted for Plane-5
+Thread-Plane-6: Docked at Gate. Passengers disembarking.
+Truck: Refueling Plane-6 (Requested by Thread-Plane-6)
+Thread-Plane-6: Boarding 30 passengers.
+Thread-Plane-6: Requesting Take-off permission.
+ATC: Take-off granted for Plane-6
+
+--- ATC FINAL STATISTICS ---
+Planes Served: 6
+Total Passengers: 164
+Sanity Check: All gates clear.
+
+Thread-Plane-1: Requesting Landing permission.
+Thread-Plane-1: Landing Permission granted for Plane-1
+Thread-Plane-2: Requesting Landing permission.
+Thread-Plane-1: Plane-1 has Landed.
+Thread-Plane-1: Docked at Gate. Passengers disembarking.
+Thread-Plane-2: Landing Permission granted for Plane-2
+Truck: Refueling Plane-1 (Requested by Thread-Plane-1)
+Thread-Plane-2: Plane-2 has Landed.
+Thread-Plane-2: Docked at Gate. Passengers disembarking.
+Thread-Plane-3: Requesting Landing permission.
+Thread-Plane-3: Landing Permission granted for Plane-3
+Thread-Plane-4: Requesting Landing permission.
+Thread-Plane-1: Boarding 8 passengers.
+Truck: Refueling Plane-2 (Requested by Thread-Plane-2)
+Thread-Plane-1: Requesting Take-off permission.
+Thread-Plane-3: Plane-3 has Landed.
+Thread-Plane-3: Docked at Gate. Passengers disembarking.
+ATC: Take-off granted for Plane-1
+Thread-Plane-5: Requesting Landing permission.
+Thread-Plane-2: Boarding 7 passengers.
+Thread-Plane-2: Requesting Take-off permission.
+Truck: Refueling Plane-3 (Requested by Thread-Plane-3)
+ATC: Take-off granted for Plane-2
+Thread-Plane-3: Boarding 13 passengers.
+Thread-Plane-3: Requesting Take-off permission.
+Thread-Plane-4: Landing Permission granted for Plane-4
+Thread-Plane-6: Requesting Landing permission.
+Thread-Plane-4: Plane-4 has Landed.
+Thread-Plane-4: Docked at Gate. Passengers disembarking.
+ATC: Take-off granted for Plane-3
+Thread-Emergency-X: Requesting Landing permission.
+ATC: EMERGENCY! Priority for Emergency-X
+Truck: Refueling Plane-4 (Requested by Thread-Plane-4)
+Thread-Plane-5: Landing Permission granted for Plane-5
+Thread-Plane-4: Boarding 49 passengers.
+Thread-Plane-5: Plane-5 has Landed.
+Thread-Plane-4: Requesting Take-off permission.
+Thread-Plane-6: Landing Permission granted for Plane-6
+Thread-Plane-5: Docked at Gate. Passengers disembarking.
+Thread-Plane-6: Plane-6 has Landed.
+Truck: Refueling Plane-5 (Requested by Thread-Plane-5)
+Thread-Plane-6: Docked at Gate. Passengers disembarking.
+ATC: Take-off granted for Plane-4
+Truck: Refueling Plane-6 (Requested by Thread-Plane-6)
+Thread-Plane-5: Boarding 38 passengers.
+Thread-Plane-5: Requesting Take-off permission.
+ATC: Take-off granted for Plane-5
+Thread-Plane-6: Boarding 29 passengers.
+Thread-Plane-6: Requesting Take-off permission.
+Thread-Emergency-X: Landing Permission granted for Emergency-X
+Thread-Emergency-X: Emergency-X has Landed.
+Thread-Emergency-X: Docked at Gate. Passengers disembarking.
+ATC: Take-off granted for Plane-6
+Truck: Refueling Emergency-X (Requested by Thread-Emergency-X)
+Thread-Emergency-X: Boarding 31 passengers.
+Thread-Emergency-X: Requesting Take-off permission.
+ATC: Take-off granted for Emergency-X
+
+--- ATC FINAL STATISTICS ---
+Planes Served: 7
+Total Passengers: 175
+Sanity Check: All gates clear.
+
+Thread-Plane-1: Requesting Landing permission.
+Thread-Plane-1: Landing Permission granted for Plane-1
+Thread-Plane-1: Plane-1 has Landed.
+Thread-Plane-1: Docked at Gate. Passengers disembarking.
+Thread-Plane-2: Requesting Landing permission.
+Thread-Plane-2: Landing Permission granted for Plane-2
+Truck: Refueling Plane-1 (Requested by Thread-Plane-1)
+Thread-Plane-2: Plane-2 has Landed.
+Thread-Plane-2: Docked at Gate. Passengers disembarking.
+Thread-Plane-1: Boarding 29 passengers.
+Thread-Plane-1: Requesting Take-off permission.
+ATC: Take-off granted for Plane-1
+Thread-Plane-3: Requesting Landing permission.
+Truck: Refueling Plane-2 (Requested by Thread-Plane-2)
+Thread-Plane-3: Landing Permission granted for Plane-3
+Thread-Plane-2: Boarding 18 passengers.
+Thread-Plane-2: Requesting Take-off permission.
+Thread-Plane-4: Requesting Landing permission.
+Thread-Plane-3: Plane-3 has Landed.
+Thread-Plane-3: Docked at Gate. Passengers disembarking.
+ATC: Take-off granted for Plane-2
+Thread-Plane-5: Requesting Landing permission.
+Truck: Refueling Plane-3 (Requested by Thread-Plane-3)
+Thread-Plane-4: Landing Permission granted for Plane-4
+Thread-Plane-6: Requesting Landing permission.
+Thread-Plane-3: Boarding 42 passengers.
+Thread-Plane-3: Requesting Take-off permission.
+Thread-Plane-4: Plane-4 has Landed.
+Thread-Plane-4: Docked at Gate. Passengers disembarking.
+Thread-Plane-5: Landing Permission granted for Plane-5
+Thread-Emergency-X: Requesting Landing permission.
+ATC: EMERGENCY! Priority for Emergency-X
+Truck: Refueling Plane-4 (Requested by Thread-Plane-4)
+Thread-Plane-5: Plane-5 has Landed.
+Thread-Plane-5: Docked at Gate. Passengers disembarking.
+ATC: Take-off granted for Plane-3
+Thread-Plane-4: Boarding 41 passengers.
+Thread-Plane-4: Requesting Take-off permission.
+Truck: Refueling Plane-5 (Requested by Thread-Plane-5)
+ATC: Take-off granted for Plane-4
+Thread-Plane-5: Boarding 29 passengers.
+Thread-Plane-5: Requesting Take-off permission.
+Thread-Plane-6: Landing Permission granted for Plane-6
+Thread-Plane-6: Plane-6 has Landed.
+Thread-Plane-6: Docked at Gate. Passengers disembarking.
+ATC: Take-off granted for Plane-5
+Truck: Refueling Plane-6 (Requested by Thread-Plane-6)
+Thread-Emergency-X: Landing Permission granted for Emergency-X
+Thread-Plane-6: Boarding 18 passengers.
+Thread-Emergency-X: Emergency-X has Landed.
+Thread-Plane-6: Requesting Take-off permission.
+Thread-Emergency-X: Docked at Gate. Passengers disembarking.
+ATC: Take-off granted for Plane-6
+Truck: Refueling Emergency-X (Requested by Thread-Emergency-X)
+Thread-Emergency-X: Boarding 19 passengers.
+Thread-Emergency-X: Requesting Take-off permission.
+ATC: Take-off granted for Emergency-X
+
+--- ATC FINAL STATISTICS ---
+Planes Served: 7
+Total Passengers: 196
+Sanity Check: All gates clear.
+
+Thread-Plane-1: Requesting Landing permission.
+Thread-Plane-1: Landing Permission granted for Plane-1
+Thread-Plane-1: Plane-1 has Landed.
+Thread-Plane-1: Docked at Gate. Passengers disembarking.
+Thread-Plane-2: Requesting Landing permission.
+Thread-Plane-2: Landing Permission granted for Plane-2
+Truck: Refueling Plane-1 (Requested by Thread-Plane-1)
+Thread-Plane-2: Plane-2 has Landed.
+Thread-Plane-2: Docked at Gate. Passengers disembarking.
+Thread-Plane-3: Requesting Landing permission.
+Thread-Plane-3: Landing Permission granted for Plane-3
+Thread-Plane-1: Boarding 17 passengers.
+Thread-Plane-1: Requesting Take-off permission.
+Truck: Refueling Plane-2 (Requested by Thread-Plane-2)
+Thread-Plane-4: Requesting Landing permission.
+Thread-Plane-3: Plane-3 has Landed.
+Thread-Plane-3: Docked at Gate. Passengers disembarking.
+ATC: Take-off granted for Plane-1
+Thread-Plane-2: Boarding 29 passengers.
+Thread-Plane-2: Requesting Take-off permission.
+Thread-Plane-5: Requesting Landing permission.
+Truck: Refueling Plane-3 (Requested by Thread-Plane-3)
+ATC: Take-off granted for Plane-2
+Thread-Plane-6: Requesting Landing permission.
+Thread-Plane-3: Boarding 48 passengers.
+Thread-Plane-3: Requesting Take-off permission.
+Thread-Plane-4: Landing Permission granted for Plane-4
+Thread-Plane-4: Plane-4 has Landed.
+Thread-Plane-4: Docked at Gate. Passengers disembarking.
+ATC: Take-off granted for Plane-3
+Truck: Refueling Plane-4 (Requested by Thread-Plane-4)
+Thread-Plane-5: Landing Permission granted for Plane-5
+Thread-Plane-4: Boarding 22 passengers.
+Thread-Plane-4: Requesting Take-off permission.
+Thread-Plane-5: Plane-5 has Landed.
+Thread-Plane-5: Docked at Gate. Passengers disembarking.
+Thread-Plane-6: Landing Permission granted for Plane-6
+Truck: Refueling Plane-5 (Requested by Thread-Plane-5)
+Thread-Plane-6: Plane-6 has Landed.
+Thread-Plane-6: Docked at Gate. Passengers disembarking.
+ATC: Take-off granted for Plane-4
+Thread-Plane-5: Boarding 16 passengers.
+Thread-Plane-5: Requesting Take-off permission.
+Truck: Refueling Plane-6 (Requested by Thread-Plane-6)
+ATC: Take-off granted for Plane-5
+Thread-Plane-6: Boarding 3 passengers.
+Thread-Plane-6: Requesting Take-off permission.
+ATC: Take-off granted for Plane-6
+
+--- ATC FINAL STATISTICS ---
+Planes Served: 6
+Total Passengers: 135
+Sanity Check: All gates clear.
+
+Thread-Plane-1: Requesting Landing permission.
+Thread-Plane-1: Landing Permission granted for Plane-1
+Thread-Plane-2: Requesting Landing permission.
+Thread-Plane-1: Plane-1 has Landed.
+Thread-Plane-1: Docked at Gate. Passengers disembarking.
+Thread-Plane-2: Landing Permission granted for Plane-2
+Truck: Refueling Plane-1 (Requested by Thread-Plane-1)
+Thread-Plane-2: Plane-2 has Landed.
+Thread-Plane-2: Docked at Gate. Passengers disembarking.
+Thread-Plane-3: Requesting Landing permission.
+Thread-Plane-3: Landing Permission granted for Plane-3
+Thread-Plane-4: Requesting Landing permission.
+Thread-Plane-1: Boarding 44 passengers.
+Thread-Plane-1: Requesting Take-off permission.
+Truck: Refueling Plane-2 (Requested by Thread-Plane-2)
+Thread-Plane-5: Requesting Landing permission.
+Thread-Plane-3: Plane-3 has Landed.
+ATC: Take-off granted for Plane-1
+Thread-Plane-3: Docked at Gate. Passengers disembarking.
+Thread-Plane-2: Boarding 33 passengers.
+Thread-Plane-2: Requesting Take-off permission.
+ATC: Take-off granted for Plane-2
+Truck: Refueling Plane-3 (Requested by Thread-Plane-3)
+Thread-Plane-6: Requesting Landing permission.
+Thread-Plane-4: Landing Permission granted for Plane-4
+Thread-Plane-3: Boarding 33 passengers.
+Thread-Plane-3: Requesting Take-off permission.
+Thread-Plane-4: Plane-4 has Landed.
+Thread-Plane-4: Docked at Gate. Passengers disembarking.
+Thread-Plane-5: Landing Permission granted for Plane-5
+Thread-Emergency-X: Requesting Landing permission.
+ATC: EMERGENCY! Priority for Emergency-X
+Truck: Refueling Plane-4 (Requested by Thread-Plane-4)
+Thread-Plane-5: Plane-5 has Landed.
+Thread-Plane-5: Docked at Gate. Passengers disembarking.
+ATC: Take-off granted for Plane-3
+Thread-Plane-4: Boarding 10 passengers.
+Thread-Plane-4: Requesting Take-off permission.
+Truck: Refueling Plane-5 (Requested by Thread-Plane-5)
+ATC: Take-off granted for Plane-4
+Thread-Plane-5: Boarding 24 passengers.
+Thread-Plane-5: Requesting Take-off permission.
+Thread-Plane-6: Landing Permission granted for Plane-6
+Thread-Plane-6: Plane-6 has Landed.
+Thread-Plane-6: Docked at Gate. Passengers disembarking.
+ATC: Take-off granted for Plane-5
+Truck: Refueling Plane-6 (Requested by Thread-Plane-6)
+Thread-Emergency-X: Landing Permission granted for Emergency-X
+Thread-Plane-6: Boarding 16 passengers.
+Thread-Plane-6: Requesting Take-off permission.
+Thread-Emergency-X: Emergency-X has Landed.
+Thread-Emergency-X: Docked at Gate. Passengers disembarking.
+ATC: Take-off granted for Plane-6
+Truck: Refueling Emergency-X (Requested by Thread-Emergency-X)
+Thread-Emergency-X: Boarding 18 passengers.
+Thread-Emergency-X: Requesting Take-off permission.
+ATC: Take-off granted for Emergency-X
+
+--- ATC FINAL STATISTICS ---
+Planes Served: 7
+Total Passengers: 178
+Sanity Check: All gates clear.
+
